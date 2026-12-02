@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Test_Assignment_News</string>
+    <string name="EmptyPublicate">Empty Publicate</string>
+    <string name="client_error">Request error</string>
+    <string name="server_error">Server error</string>
+    <string name="timeout_error">Request timed out</string>
+    <string name="network_error">Network connection error</string>
+    <string name="unknown_error">Unknown error</string>
+    <string name="empty_publication">Empty publication</string>
+    <string name="empty_publications">No publications found</string>
+    <string name="loading">Loading...</string>
+
+    <string name="Publications">Publications</string>
+</resources>

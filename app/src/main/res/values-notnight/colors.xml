@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="errorlogo">#FF0000</color>
+    <color name="errorlogoborder">#FFFFFF</color>
+    <color name="toolbar">#9B816E</color>
+    <color name="toolbartext">#000000</color>
+
+</resources>
