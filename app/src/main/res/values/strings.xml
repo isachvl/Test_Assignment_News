@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">Test_Assignment_News</string>
+    <string name="app_name">Publications App</string>
     <string name="EmptyPublicate">Empty Publicate</string>
     <string name="client_error">Request error</string>
     <string name="server_error">Server error</string>
