@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>    <string name="app_name">Публикации</string>
+    <string name="EmptyPublicate">Публикации отсутствуют</string>
+    <string name="client_error">Ошибка запроса</string>
+    <string name="server_error">Ошибка сервера</string>
+    <string name="timeout_error">Время ожидания запроса истекло</string>
+    <string name="network_error">Ошибка подключения к интернету</string>
+    <string name="unknown_error">Неизвестная ошибка</string>
+    <string name="empty_publication">Пустая публикация</string>
+    <string name="empty_publications">Публикации не найдены</string>
+    <string name="loading">Загрузка...</string>
+    <string name="Publications">Публикации</string></resources>
